@@ -1,0 +1,13 @@
+venv/
+
+# Ignore Python virtual environments
+venv/
+jfo_venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore VS Code and Jupyter stuff
+.vscode/
+.ipynb_checkpoints/
